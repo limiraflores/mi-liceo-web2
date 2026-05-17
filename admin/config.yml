@@ -1,0 +1,13 @@
+backend:
+  name: github
+  repo: limiraflores/mi-liceo-web2
+media_folder: 'images'
+public_folder: '/images'
+collections:
+  - name: 'noticias'
+    label: 'Noticias'
+    folder: 'noticias'
+    create: true
+    fields:
+      - {label: 'Título', name: 'title', widget: 'string'}
+      - {label: 'Contenido', name: 'body', widget: 'markdown'}
